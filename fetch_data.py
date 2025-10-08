@@ -8,12 +8,7 @@ BASE_URL = "https://api.eia.gov/v2"
 
 
 def load_api_key():
-    # Try environment first
-    key = os.environ.get('API_KEY')
-    if key:
-        return key
-
-    # Fallback: try to read a .env file in the repo root
+    # Always load API key from the local .env file in the repository root.
     env_path = os.path.join(os.path.dirname(__file__), '.env')
     try:
         with open(env_path, 'r', encoding='utf-8') as f:
@@ -27,9 +22,10 @@ def load_api_key():
                 if k.strip() == 'API_KEY':
                     return v.strip().strip('"').strip("'")
     except FileNotFoundError:
-        pass
+        raise RuntimeError(f".env file not found at {env_path}. Create a .env with API_KEY=your_key")
 
-    return None
+    # If the file exists but no API_KEY entry was found, raise
+    raise RuntimeError("API_KEY not found in .env. Please add a line like: API_KEY=your_key")
 
 
 API_KEY = load_api_key()
