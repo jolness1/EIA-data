@@ -1,0 +1,92 @@
+Plant Id,"Combined Heat AndPower Plant",Nuclear Unit Id,Plant Name,Operator Name,Operator Id,Plant State,Census Region,NERC Region,Reserved,NAICS Code,EIA Sector Number,Sector Name,"ReportedPrime Mover","ReportedFuel Type Code","MERFuel Type Code","BalancingAuthority Code","RespondentFrequency","Net Generation(Megawatt hours)",YEAR
+2176,N,.,Glendive GT,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,GT,DFO,DFO,MISO,A,269,2024
+2176,N,.,Glendive GT,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,GT,NG,NG,MISO,A,2291,2024
+2177,N,.,Miles City GT,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,GT,DFO,DFO,MISO,A,10,2024
+2177,N,.,Miles City GT,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,GT,NG,NG,MISO,A,321,2024
+2181,N,.,Black Eagle,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,127466,2024
+2182,N,.,Cochrane,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,228009,2024
+2185,N,.,Hauser,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,134425,2024
+2186,N,.,Holter,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,265780,2024
+2188,N,.,Selis Ksanka Qlispe,Energy Keepers Inc,60973,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,970297,2024
+2191,N,.,Morony,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,255027,2024
+2192,N,.,Mystic,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,53734,2024
+2193,N,.,Rainbow (MT),NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,328967,2024
+2194,N,.,Ryan,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,434562,2024
+2195,N,.,Thompson Falls,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,436437,2024
+2199,N,.,Noxon Rapids,Avista Corp,20169,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,AVA,AM,1324290,2024
+2203,N,.,Hungry Horse,U S Bureau of Reclamation,2518,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,BPAT,AM,730341,2024
+2204,N,.,Yellowtail,U S Bureau of Reclamation,2518,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,WAUW,AM,798419,2024
+6076,N,.,Colstrip,Talen Montana LLC,15298,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,DFO,DFO,NWMT,M,11273,2024
+6076,N,.,Colstrip,Talen Montana LLC,15298,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,SUB,COL,NWMT,M,9017184,2024
+6076,N,.,Colstrip,Talen Montana LLC,15298,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,WO,WOO,NWMT,M,0,2024
+6089,N,.,Lewis & Clark,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,IC,LIG,COL,MISO,M,0,2024
+6089,N,.,Lewis & Clark,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,IC,NG,NG,MISO,M,1812,2024
+6089,N,.,Lewis & Clark,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,IC,SUB,COL,MISO,M,0,2024
+6172,N,.,Libby,USACE Northwestern Division,19400,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,BPAT,AM,1890551,2024
+6400,N,.,Canyon Ferry,U S Bureau of Reclamation,2518,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,WAUW,AM,275056,2024
+6422,N,.,Madison Dam,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,76209,2024
+6459,N,.,Big Fork,PacifiCorp,14354,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,PACE,AM,21336,2024
+6623,N,.,Fort Peck,USACE-Omaha,19635,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,WAUW,AM,751635,2024
+10138,N,.,South Dry Creek Hydro,Hydrodynamics Inc,9370,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,3787,2024
+10784,N,.,Colstrip Energy LP,Colstrip Energy LP,4217,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,DFO,DFO,NWMT,AM,443,2024
+10784,N,.,Colstrip Energy LP,Colstrip Energy LP,4217,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,SUB,COL,NWMT,A,0,2024
+10784,N,.,Colstrip Energy LP,Colstrip Energy LP,4217,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,WC,WOC,NWMT,AM,287076,2024
+50931,Y,.,Yellowstone Energy LP,Yellowstone Energy LP,21773,MT,MTN,WECC,,22,3,NAICS-22 Cogen,ST,DFO,DFO,NWMT,M,916,2024
+50931,Y,.,Yellowstone Energy LP,Yellowstone Energy LP,21773,MT,MTN,WECC,,22,3,NAICS-22 Cogen,ST,OG,OOG,NWMT,M,5491,2024
+50931,Y,.,Yellowstone Energy LP,Yellowstone Energy LP,21773,MT,MTN,WECC,,22,3,NAICS-22 Cogen,ST,PC,PC,NWMT,M,375425,2024
+54006,N,.,Broadwater Power Project,Montana Dept-Natural Res&Consv,12380,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,47432,2024
+55749,N,.,Hardin Generator Project,Heorot Power Management,16233,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,BIT,COL,NWMT,AM,7598,2024
+55749,N,.,Hardin Generator Project,Heorot Power Management,16233,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,NG,NG,NWMT,AM,4289,2024
+55749,N,.,Hardin Generator Project,Heorot Power Management,16233,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,ST,SUB,COL,NWMT,AM,469114,2024
+55866,N,.,Basin Creek Plant,Basin Creek Power Services LLC,1308,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,IC,NG,NG,NWMT,M,182628,2024
+56377,N,.,Judith Gap Wind Energy Center,Invenergy Services LLC,49893,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,M,415024,2024
+56496,N,.,Phillips 66 Billings Refinery,Phillips 66 Billings Refinery,54916,MT,MTN,WECC,,32411,6,Industrial NAICS Non-Cogen,ST,NG,NG,NWMT,A,0,2024
+56496,N,.,Phillips 66 Billings Refinery,Phillips 66 Billings Refinery,54916,MT,MTN,WECC,,32411,6,Industrial NAICS Non-Cogen,ST,OG,OOG,NWMT,A,0,2024
+56499,N,.,Tiber Dam Hydroelectric Plant,Tiber Montana LLC,55704,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,WAUW,AM,36106,2024
+56591,N,.,Horseshoe Bend Wind Park,"Cycle Holdings, LLC",61185,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,AM,108,2024
+56606,N,.,Culbertson Generation Station,Basin Electric Power Coop,1307,MT,MTN,MRO,,22,1,Electric Utility,GT,NG,NG,SWPP,A,251232,2024
+56782,N,.,Diamond Willow Wind Facility,Montana-Dakota Utilities Co,12199,MT,MTN,MRO,,22,1,Electric Utility,WT,WND,WND,MISO,AM,85972,2024
+56833,N,.,OREG 1 Inc,Ormat Nevada Inc,34691,MT,MTN,MRO,,22,2,NAICS-22 Non-Cogen,OT,WH,OTH,SWPP,M,146151,2024
+56880,N,.,OREG 2 Inc,Ormat Nevada Inc,34691,MT,MTN,MRO,,22,2,NAICS-22 Non-Cogen,OT,WH,OTH,SWPP,M,109546,2024
+56908,N,.,Dave Gates Generating Station,NorthWestern Energy (MT wind/thermal),56815,MT,MTN,WECC,,22,1,Electric Utility,GT,DFO,DFO,NWMT,M,6196,2024
+56908,N,.,Dave Gates Generating Station,NorthWestern Energy (MT wind/thermal),56815,MT,MTN,WECC,,22,1,Electric Utility,GT,NG,NG,NWMT,M,468500,2024
+57049,N,.,NaturEner Glacier Wind Energy 1,NaturEner Glacier Wind Energy 1 LLC,56365,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,GWA,M,225577,2024
+57050,N,.,NaturEner Glacier Wind Energy 2,NaturEner Glacier Wind Energy 2 LLC,56366,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,GWA,M,267992,2024
+57690,N,.,Turnbull Hydro,Turnbull Hydro LLC,57018,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,19150,2024
+57748,N,.,Gordon Butte Wind LLC,Gordon Butte Wind LLC,57042,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,AM,72751,2024
+57914,Y,.,Sidney MT Plant,Sidney Sugars Incorporated,57296,MT,MTN,MRO,,311,7,Industrial NAICS Cogen,ST,LIG,COL,NWMT,M,0,2024
+57914,Y,.,Sidney MT Plant,Sidney Sugars Incorporated,57296,MT,MTN,MRO,,311,7,Industrial NAICS Cogen,ST,NG,NG,NWMT,M,0,2024
+57914,Y,.,Sidney MT Plant,Sidney Sugars Incorporated,57296,MT,MTN,MRO,,311,7,Industrial NAICS Cogen,ST,PG,WOO,NWMT,M,0,2024
+57914,Y,.,Sidney MT Plant,Sidney Sugars Incorporated,57296,MT,MTN,MRO,,311,7,Industrial NAICS Cogen,ST,WDS,WWW,NWMT,M,0,2024
+57963,N,.,Musselshell Wind Project,Musselshell Wind Project LLC,57333,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,AM,23090,2024
+57965,N,.,Musselshell Wind Project Two LLC,Musselshell Wind Project Two LLC,57338,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,AM,26514,2024
+57995,N,.,NaturEner Rim Rock Energy,NaturEner Rim Rock Energy LLC,57370,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,WWA,M,600534,2024
+58218,N,.,Spion Kop Wind Farm,NorthWestern Energy (MT wind/thermal),56815,MT,MTN,WECC,,22,1,Electric Utility,WT,WND,WND,NWMT,AM,110819,2024
+58392,N,.,Flint Creek Hydroelectric LLC,Hydrodynamics Inc,9370,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,11027,2024
+58523,Y,.,Stoltze CoGen1,F H Stoltze Land & Lumber Co,58498,MT,MTN,WECC,,321,7,Industrial NAICS Cogen,ST,WDS,WWW,BPAT,M,17214,2024
+58966,N,.,Fairfield Wind,Greenbacker Renewable Energy Corporation,60025,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,AM,25925,2024
+59003,N,.,Two Dot Wind Farm,NorthWestern Energy (MT wind/thermal),56815,MT,MTN,WECC,,22,1,Electric Utility,WT,WND,WND,NWMT,AM,34841,2024
+59757,N,.,Pryor Mountain Wind,PacifiCorp,14354,MT,MTN,WECC,,22,1,Electric Utility,WT,WND,WND,PACE,M,730700,2024
+60486,N,.,Greenfield Wind - MT,Greenbacker Renewable Energy Corporation,60025,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,AM,82086,2024
+61155,N,.,Big Timber Wind Farm,Consolidated Edison Development Inc.,56769,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,M,72169,2024
+61289,N,.,"River Bend Solar, LLC (MT)","Adapture Renewables, Inc.",60496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,3594,2024
+61290,N,.,"South Mills Solar, LLC","Adapture Renewables, Inc.",60496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,5697,2024
+61291,N,.,"Green Meadow Solar, LLC","Adapture Renewables, Inc.",60496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,5626,2024
+61335,N,.,"Great Divide Solar, LLC","Adapture Renewables, Inc.",60496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,6224,2024
+61336,N,.,"Black Eagle Solar, LLC","Adapture Renewables, Inc.",60496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,5165,2024
+61337,N,.,"Magpie Solar, LLC","Adapture Renewables, Inc.",60496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,5714,2024
+61858,N,.,"Stillwater Wind, LLC",Pattern Operators LP,56545,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,M,274800,2024
+62319,Y,.,Western Sugar Cooperative - Billings,Western Sugar Cooperative - Billings,61819,MT,MTN,WECC,,311,7,Industrial NAICS Cogen,ST,BIT,COL,NWMT,A,0,2024
+62319,Y,.,Western Sugar Cooperative - Billings,Western Sugar Cooperative - Billings,61819,MT,MTN,WECC,,311,7,Industrial NAICS Cogen,ST,NG,NG,NWMT,A,778,2024
+62319,Y,.,Western Sugar Cooperative - Billings,Western Sugar Cooperative - Billings,61819,MT,MTN,WECC,,311,7,Industrial NAICS Cogen,ST,SUB,COL,NWMT,A,4514,2024
+62939,N,.,South Peak Wind,ALLETE Clean Energy,59496,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,M,258911,2024
+64032,N,.,MTSUN,Greenbacker Renewable Energy Corporation,60025,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,173865,2024
+64189,N,.,Apex Solar,Apex Solar LLC,63803,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,PV,SUN,SUN,NWMT,M,156658,2024
+64505,N,.,Flathead Landfill to Gas Energy Facility,Flathead Electric Coop Inc,6395,MT,MTN,WECC,,22,1,Electric Utility,IC,LFG,MLG,BPAT,A,17770,2024
+65577,N,.,Clearwater Wind I,Clearwater Energy Resources LLC,64896,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,PSEI,M,1234055,2024
+66183,N,.,Clearwater Wind East,"Clearwater Wind East, LLC",65311,MT,MTN,WECC,,22,1,Electric Utility,WT,WND,WND,NWMT,M,766640,2024
+66184,N,.,Clearwater Wind II,"Clearwater Wind II, LLC",65312,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,NWMT,M,377083,2024
+66811,N,.,Clearwater Wind III,"Clearwater Wind III, LLC",65780,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,WT,WND,WND,AVA,M,125121,2024
+67766,N,.,Yellowstone County Generating Station,NorthWestern Energy (MT wind/thermal),56815,MT,MTN,WECC,,22,1,Electric Utility,IC,NG,NG,NWMT,M,83378,2024
+68260,N,.,GCC Trident Solar Project,GCC Trident LLC,66692,MT,MTN,,,327,6,Industrial NAICS Non-Cogen,PV,SUN,SUN,NWMT,AM,3687,2024
+99999,N,.,State-Fuel Level Increment,State-Fuel Level Increment,99999,MT,MTN,,,99999,2,NAICS-22 Non-Cogen,WT,WND,WND,State-Fuel Level Increment,,4479,2024

@@ -1,0 +1,24 @@
+Plant Id,"Combined Heat AndPower Plant",Nuclear Unit Id,Plant Name,Operator Name,Operator Id,Plant State,Census Region,NERC Region,Reserved,NAICS Code,EIA Sector Number,Sector Name,"ReportedPrime Mover","ReportedFuel Type Code","MERFuel Type Code","BalancingAuthority Code","RespondentFrequency","Net Generation(Megawatt hours)",YEAR
+2181,N,.,Black Eagle,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"127,466",2024
+2182,N,.,Cochrane,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"228,009",2024
+2185,N,.,Hauser,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"134,425",2024
+2186,N,.,Holter,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"265,780",2024
+2188,N,.,Selis Ksanka Qlispe,Energy Keepers Inc,60973,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"970,297",2024
+2191,N,.,Morony,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"255,027",2024
+2192,N,.,Mystic,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"53,734",2024
+2193,N,.,Rainbow (MT),NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"328,967",2024
+2194,N,.,Ryan,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"434,562",2024
+2195,N,.,Thompson Falls,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"436,437",2024
+2199,N,.,Noxon Rapids,Avista Corp,20169,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,AVA,AM,"1,324,290",2024
+2203,N,.,Hungry Horse,U S Bureau of Reclamation,2518,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,BPAT,AM,"730,341",2024
+2204,N,.,Yellowtail,U S Bureau of Reclamation,2518,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,WAUW,AM,"798,419",2024
+6172,N,.,Libby,USACE Northwestern Division,19400,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,BPAT,AM,"1,890,551",2024
+6400,N,.,Canyon Ferry,U S Bureau of Reclamation,2518,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,WAUW,AM,"275,056",2024
+6422,N,.,Madison Dam,NorthWestern Energy (MT Hydro),13902,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,NWMT,AM,"76,209",2024
+6459,N,.,Big Fork,PacifiCorp,14354,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,PACE,AM,"21,336",2024
+6623,N,.,Fort Peck,USACE-Omaha,19635,MT,MTN,WECC,,22,1,Electric Utility,HY,WAT,HYC,WAUW,AM,"751,635",2024
+10138,N,.,South Dry Creek Hydro,Hydrodynamics Inc,9370,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,"3,787",2024
+54006,N,.,Broadwater Power Project,Montana Dept-Natural Res&Consv,12380,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,"47,432",2024
+56499,N,.,Tiber Dam Hydroelectric Plant,Tiber Montana LLC,55704,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,WAUW,AM,"36,106",2024
+57690,N,.,Turnbull Hydro,Turnbull Hydro LLC,57018,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,"19,150",2024
+58392,N,.,Flint Creek Hydroelectric LLC,Hydrodynamics Inc,9370,MT,MTN,WECC,,22,2,NAICS-22 Non-Cogen,HY,WAT,HYC,NWMT,AM,"11,027",2024

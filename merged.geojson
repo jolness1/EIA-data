@@ -1,0 +1,2605 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.378853,
+          46.81771
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Clearwater Wind I",
+        "plantid": "65577",
+        "period": "2024-01",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "64896",
+        "entityName": "Clearwater Energy Resources LLC",
+        "plantName": "Clearwater Wind I",
+        "county": "Rosebud",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2022-11",
+        "balancing_authority_code": "PSEI",
+        "balancing_authority_name": "Puget Sound Energy",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "65577",
+        "state": "MT",
+        "group_key": "PID:65577",
+        "nameplate_capacity_mw": 568.3,
+        "generation": 1736259.0,
+        "generation_mw_avg": 198.20308219178082,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.34876488156216934,
+        "capacity_factor_pct": 34.876488156216936
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1097,
+          48.51
+        ]
+      },
+      "properties": {
+        "plantName_gen": "NaturEner Glacier Wind Energy 1",
+        "plantid": "57049",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "56365",
+        "entityName": "NaturEner Glacier Wind Energy 1 LLC",
+        "plantName": "NaturEner Glacier Wind Energy 1",
+        "county": "Toole",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2008-10",
+        "balancing_authority_code": "GWA",
+        "balancing_authority_name": "NaturEner Power Watch, LLC (GWA)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "57049",
+        "state": "MT",
+        "group_key": "PID:57049",
+        "nameplate_capacity_mw": 210.0,
+        "generation": 493569.0,
+        "generation_mw_avg": 56.34349315068493,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.2683023483365949,
+        "capacity_factor_pct": 26.83023483365949
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.3975,
+          48.2139
+        ]
+      },
+      "properties": {
+        "plantName_gen": "OREG 1 Inc",
+        "plantid": "56833",
+        "period": "2024-09",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "34691",
+        "entityName": "Ormat Nevada Inc",
+        "plantName": "OREG 1 Inc",
+        "county": "Roosevelt",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2006-10",
+        "balancing_authority_code": "SWPP",
+        "balancing_authority_name": "Southwest Power Pool",
+        "energy_source_code": "WH",
+        "energy_source_desc": "Waste Heat",
+        "plantCode": "56833",
+        "state": "MT",
+        "group_key": "PID:56833",
+        "nameplate_capacity_mw": 60.0,
+        "generation": 255697.0,
+        "generation_mw_avg": 29.189155251141553,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.4864859208523592,
+        "capacity_factor_pct": 48.64859208523592
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1652,
+          45.206341
+        ]
+      },
+      "properties": {
+        "plantName_gen": "South Dry Creek Hydro",
+        "plantid": "10138",
+        "period": "2024-01",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "9370",
+        "entityName": "Hydrodynamics Inc",
+        "plantName": "South Dry Creek Hydro",
+        "county": "Carbon",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1985-09",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "10138",
+        "state": "MT",
+        "group_key": "PID:10138",
+        "nameplate_capacity_mw": 2.0,
+        "generation": 3787.0,
+        "generation_mw_avg": 0.43230593607305934,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.21615296803652967,
+        "capacity_factor_pct": 21.615296803652967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.6547,
+          45.9752
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Colstrip Energy LP",
+        "plantid": "10784",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "4217",
+        "entityName": "Colstrip Energy LP",
+        "plantName": "Colstrip Energy LP",
+        "county": "Rosebud",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1990-02",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WC",
+        "energy_source_desc": "Waste Coal",
+        "plantCode": "10784",
+        "state": "MT",
+        "group_key": "PID:10784",
+        "nameplate_capacity_mw": 46.1,
+        "generation": 287519.0,
+        "generation_mw_avg": 32.821803652968036,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.71196971047653,
+        "capacity_factor_pct": 71.19697104765301
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.74,
+          47.0539
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Glendive GT",
+        "plantid": "2176",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "12199",
+        "entityName": "Montana-Dakota Utilities Co",
+        "plantName": "Glendive GT",
+        "county": "Dawson",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2003-05",
+        "balancing_authority_code": "MISO",
+        "balancing_authority_name": "Midcontinent Independent Transmission System Operator, Inc..",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "2176",
+        "state": "MT",
+        "group_key": "PID:2176",
+        "nameplate_capacity_mw": 83.7,
+        "generation": 2560.0,
+        "generation_mw_avg": 0.2922374429223744,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.003491486773266122,
+        "capacity_factor_pct": 0.3491486773266122
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.7953,
+          46.4112
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Miles City GT",
+        "plantid": "2177",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "12199",
+        "entityName": "Montana-Dakota Utilities Co",
+        "plantName": "Miles City GT",
+        "county": "Custer",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1972-05",
+        "balancing_authority_code": "MISO",
+        "balancing_authority_name": "Midcontinent Independent Transmission System Operator, Inc..",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "2177",
+        "state": "MT",
+        "group_key": "PID:2177",
+        "nameplate_capacity_mw": 23.3,
+        "generation": 331.0,
+        "generation_mw_avg": 0.03778538812785388,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.0016216904775902953,
+        "capacity_factor_pct": 0.16216904775902952
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.261442,
+          47.521331
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Black Eagle",
+        "plantid": "2181",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Black Eagle",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1927-09",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2181",
+        "state": "MT",
+        "group_key": "PID:2181",
+        "nameplate_capacity_mw": 24.0,
+        "generation": 127466.0,
+        "generation_mw_avg": 14.550913242009132,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.6062880517503805,
+        "capacity_factor_pct": 60.628805175038046
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.194969,
+          47.5375
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Cochrane",
+        "plantid": "2182",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Cochrane",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1958-07",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2182",
+        "state": "MT",
+        "group_key": "PID:2182",
+        "nameplate_capacity_mw": 28.4,
+        "generation": 228009.0,
+        "generation_mw_avg": 26.028424657534245,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.9164938259695157,
+        "capacity_factor_pct": 91.64938259695157
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.887341,
+          46.765941
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Hauser",
+        "plantid": "2185",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Hauser",
+        "county": "Lewis and Clark",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2021-05",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2185",
+        "state": "MT",
+        "group_key": "PID:2185",
+        "nameplate_capacity_mw": 16.3,
+        "generation": 134425.0,
+        "generation_mw_avg": 15.345319634703197,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.9414306524357788,
+        "capacity_factor_pct": 94.14306524357788
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0047,
+          46.9915
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Holter",
+        "plantid": "2186",
+        "period": "2024-01",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Holter",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1918-07",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2186",
+        "state": "MT",
+        "group_key": "PID:2186",
+        "nameplate_capacity_mw": 39.2,
+        "generation": 265780.0,
+        "generation_mw_avg": 30.340182648401825,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.7739842512347404,
+        "capacity_factor_pct": 77.39842512347404
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.2339,
+          47.6777
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Selis Ksanka Qlispe",
+        "plantid": "2188",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "60973",
+        "entityName": "Energy Keepers Inc",
+        "plantName": "Selis Ksanka Qlispe",
+        "county": "Lake",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1938-10",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2188",
+        "state": "MT",
+        "group_key": "PID:2188",
+        "nameplate_capacity_mw": 227.79999999999998,
+        "generation": 970297.0,
+        "generation_mw_avg": 110.76449771689498,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.4862357230767998,
+        "capacity_factor_pct": 48.62357230767998
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.060898,
+          47.581737
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Morony",
+        "plantid": "2191",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Morony",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1930-01",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2191",
+        "state": "MT",
+        "group_key": "PID:2191",
+        "nameplate_capacity_mw": 63.0,
+        "generation": 255027.0,
+        "generation_mw_avg": 29.112671232876714,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.4621058925853447,
+        "capacity_factor_pct": 46.21058925853447
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.762489,
+          45.225741
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Mystic",
+        "plantid": "2192",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Mystic",
+        "county": "Stillwater",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1925-05",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2192",
+        "state": "MT",
+        "group_key": "PID:2192",
+        "nameplate_capacity_mw": 12.0,
+        "generation": 53734.0,
+        "generation_mw_avg": 6.134018264840183,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.5111681887366819,
+        "capacity_factor_pct": 51.116818873668194
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.2045,
+          47.5344
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Rainbow (MT)",
+        "plantid": "2193",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Rainbow (MT)",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2013-03",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2193",
+        "state": "MT",
+        "group_key": "PID:2193",
+        "nameplate_capacity_mw": 59.0,
+        "generation": 328967.0,
+        "generation_mw_avg": 37.553310502283104,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.6364967881742899,
+        "capacity_factor_pct": 63.64967881742899
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.122546,
+          47.569939
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Ryan",
+        "plantid": "2194",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Ryan",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1915-08",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2194",
+        "state": "MT",
+        "group_key": "PID:2194",
+        "nameplate_capacity_mw": 55.199999999999996,
+        "generation": 434562.0,
+        "generation_mw_avg": 49.60753424657534,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.8986872146118722,
+        "capacity_factor_pct": 89.86872146118722
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.358237,
+          47.593155
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Thompson Falls",
+        "plantid": "2195",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Thompson Falls",
+        "county": "Sanders",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1917-07",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2195",
+        "state": "MT",
+        "group_key": "PID:2195",
+        "nameplate_capacity_mw": 98.1,
+        "generation": 436437.0,
+        "generation_mw_avg": 49.821575342465756,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.5078651920740648,
+        "capacity_factor_pct": 50.78651920740648
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.73361,
+          47.96048
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Noxon Rapids",
+        "plantid": "2199",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "20169",
+        "entityName": "Avista Corp",
+        "plantName": "Noxon Rapids",
+        "county": "Sanders",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1959-09",
+        "balancing_authority_code": "AVA",
+        "balancing_authority_name": "Avista Corporation",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2199",
+        "state": "MT",
+        "group_key": "PID:2199",
+        "nameplate_capacity_mw": 487.8,
+        "generation": 1324290.0,
+        "generation_mw_avg": 151.17465753424656,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.309911147056676,
+        "capacity_factor_pct": 30.9911147056676
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.01443,
+          48.341521
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Hungry Horse",
+        "plantid": "2203",
+        "period": "2024-10",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "2518",
+        "entityName": "U S Bureau of Reclamation",
+        "plantName": "Hungry Horse",
+        "county": "Flathead",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1952-10",
+        "balancing_authority_code": "BPAT",
+        "balancing_authority_name": "Bonneville Power Administration",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2203",
+        "state": "MT",
+        "group_key": "PID:2203",
+        "nameplate_capacity_mw": 428.0,
+        "generation": 730341.0,
+        "generation_mw_avg": 83.3722602739726,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.1947950006401229,
+        "capacity_factor_pct": 19.47950006401229
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.957515,
+          45.307406
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Yellowtail",
+        "plantid": "2204",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "2518",
+        "entityName": "U S Bureau of Reclamation",
+        "plantName": "Yellowtail",
+        "county": "Big Horn",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1966-11",
+        "balancing_authority_code": "WAUW",
+        "balancing_authority_name": "Western Area Power Administration UGP West",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "2204",
+        "state": "MT",
+        "group_key": "PID:2204",
+        "nameplate_capacity_mw": 278.20000000000005,
+        "generation": 798419.0,
+        "generation_mw_avg": 91.14372146118721,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3276194157483364,
+        "capacity_factor_pct": 32.76194157483364
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.4278,
+          45.8117
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Yellowstone Energy LP",
+        "plantid": "50931",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-chp",
+        "sectorName": "IPP CHP",
+        "entityid": "21773",
+        "entityName": "Yellowstone Energy LP",
+        "plantName": "Yellowstone Energy LP",
+        "county": "Yellowstone",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1995-06",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "PC",
+        "energy_source_desc": "Petroleum Coke",
+        "plantCode": "50931",
+        "state": "MT",
+        "group_key": "PID:50931",
+        "nameplate_capacity_mw": 68.0,
+        "generation": 381832.0,
+        "generation_mw_avg": 43.588127853881275,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.6410018802041364,
+        "capacity_factor_pct": 64.10018802041364
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.407656,
+          46.12061
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Broadwater Power Project",
+        "plantid": "54006",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "12380",
+        "entityName": "Montana Dept-Natural Res&Consv",
+        "plantName": "Broadwater Power Project",
+        "county": "Broadwater",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1989-06",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "54006",
+        "state": "MT",
+        "group_key": "PID:54006",
+        "nameplate_capacity_mw": 9.7,
+        "generation": 47432.0,
+        "generation_mw_avg": 5.414611872146119,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.5582074094995999,
+        "capacity_factor_pct": 55.82074094995999
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.6,
+          45.7578
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Hardin Generator Project",
+        "plantid": "55749",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "16233",
+        "entityName": "Heorot Power Management",
+        "plantName": "Hardin Generator Project",
+        "county": "Big Horn",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2006-03",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUB",
+        "energy_source_desc": "Subbituminous Coal",
+        "plantCode": "55749",
+        "state": "MT",
+        "group_key": "PID:55749",
+        "nameplate_capacity_mw": 115.7,
+        "generation": 481001.0,
+        "generation_mw_avg": 54.9087899543379,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.4745789970124278,
+        "capacity_factor_pct": 47.45789970124278
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.5194,
+          45.9293
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Basin Creek Plant",
+        "plantid": "55866",
+        "period": "2024-09",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "1308",
+        "entityName": "Basin Creek Power Services LLC",
+        "plantName": "Basin Creek Plant",
+        "county": "Silver Bow",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2006-06",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "55866",
+        "state": "MT",
+        "group_key": "PID:55866",
+        "nameplate_capacity_mw": 54.9,
+        "generation": 182628.0,
+        "generation_mw_avg": 20.84794520547945,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.37974399281383336,
+        "capacity_factor_pct": 37.974399281383334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.7531,
+          46.5725
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Judith Gap Wind Energy Center",
+        "plantid": "56377",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "49893",
+        "entityName": "Invenergy Services LLC",
+        "plantName": "Judith Gap Wind Energy Center",
+        "county": "Wheatland",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2005-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "56377",
+        "state": "MT",
+        "group_key": "PID:56377",
+        "nameplate_capacity_mw": 135.0,
+        "generation": 415024.0,
+        "generation_mw_avg": 47.377168949771686,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.350941992220531,
+        "capacity_factor_pct": 35.0941992220531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.1018,
+          48.318
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Tiber Dam Hydroelectric Plant",
+        "plantid": "56499",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "55704",
+        "entityName": "Tiber Montana LLC",
+        "plantName": "Tiber Dam Hydroelectric Plant",
+        "county": "Liberty",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2004-06",
+        "balancing_authority_code": "WAUW",
+        "balancing_authority_name": "Western Area Power Administration UGP West",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "56499",
+        "state": "MT",
+        "group_key": "PID:56499",
+        "nameplate_capacity_mw": 7.5,
+        "generation": 36106.0,
+        "generation_mw_avg": 4.121689497716895,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.5495585996955861,
+        "capacity_factor_pct": 54.95585996955861
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.4392,
+          47.4983
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Horseshoe Bend Wind Park",
+        "plantid": "56591",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "61185",
+        "entityName": "Cycle Holdings, LLC",
+        "plantName": "Horseshoe Bend Wind Park",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2006-02",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "56591",
+        "state": "MT",
+        "group_key": "PID:56591",
+        "nameplate_capacity_mw": 9.0,
+        "generation": 108.0,
+        "generation_mw_avg": 0.012328767123287671,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.0013698630136986301,
+        "capacity_factor_pct": 0.136986301369863
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.391667,
+          48.21
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Culbertson Generation Station",
+        "plantid": "56606",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "1307",
+        "entityName": "Basin Electric Power Coop",
+        "plantName": "Culbertson Generation Station",
+        "county": "Roosevelt",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2010-12",
+        "balancing_authority_code": "SWPP",
+        "balancing_authority_name": "Southwest Power Pool",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "56606",
+        "state": "MT",
+        "group_key": "PID:56606",
+        "nameplate_capacity_mw": 108.2,
+        "generation": 251232.0,
+        "generation_mw_avg": 28.67945205479452,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.26505963082065176,
+        "capacity_factor_pct": 26.505963082065175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.1836,
+          46.2753
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Diamond Willow Wind Facility",
+        "plantid": "56782",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "12199",
+        "entityName": "Montana-Dakota Utilities Co",
+        "plantName": "Diamond Willow Wind Facility",
+        "county": "Fallon",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2007-12",
+        "balancing_authority_code": "MISO",
+        "balancing_authority_name": "Midcontinent Independent Transmission System Operator, Inc..",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "56782",
+        "state": "MT",
+        "group_key": "PID:56782",
+        "nameplate_capacity_mw": 30.0,
+        "generation": 85972.0,
+        "generation_mw_avg": 9.814155251141553,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3271385083713851,
+        "capacity_factor_pct": 32.71385083713851
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.876605,
+          46.104713
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Dave Gates Generating Station",
+        "plantid": "56908",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "56815",
+        "entityName": "NorthWestern Energy (MT wind/thermal)",
+        "plantName": "Dave Gates Generating Station",
+        "county": "Deer Lodge",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2011-01",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "56908",
+        "state": "MT",
+        "group_key": "PID:56908",
+        "nameplate_capacity_mw": 203.10000000000002,
+        "generation": 474696.0,
+        "generation_mw_avg": 54.18904109589041,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.2668096558143299,
+        "capacity_factor_pct": 26.680965581432993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.096944,
+          47.605278
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Turnbull Hydro",
+        "plantid": "57690",
+        "period": "2024-07",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "57018",
+        "entityName": "Turnbull Hydro LLC",
+        "plantName": "Turnbull Hydro",
+        "county": "Teton",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2011-07",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "57690",
+        "state": "MT",
+        "group_key": "PID:57690",
+        "nameplate_capacity_mw": 13.0,
+        "generation": 19150.0,
+        "generation_mw_avg": 2.1860730593607305,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.16815946610467158,
+        "capacity_factor_pct": 16.815946610467158
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.337777,
+          46.411944
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Gordon Butte Wind LLC",
+        "plantid": "57748",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "57042",
+        "entityName": "Gordon Butte Wind LLC",
+        "plantName": "Gordon Butte Wind LLC",
+        "county": "Meagher",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2018-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "57748",
+        "state": "MT",
+        "group_key": "PID:57748",
+        "nameplate_capacity_mw": 17.7,
+        "generation": 72751.0,
+        "generation_mw_avg": 8.304908675799087,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.469203879988649,
+        "capacity_factor_pct": 46.920387998864896
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.482778,
+          46.275278
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Musselshell Wind Project",
+        "plantid": "57963",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "57333",
+        "entityName": "Musselshell Wind Project LLC",
+        "plantName": "Musselshell Wind Project",
+        "county": "Wheatland",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2012-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "57963",
+        "state": "MT",
+        "group_key": "PID:57963",
+        "nameplate_capacity_mw": 10.0,
+        "generation": 23090.0,
+        "generation_mw_avg": 2.6358447488584473,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.26358447488584474,
+        "capacity_factor_pct": 26.358447488584474
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.482778,
+          46.275278
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Musselshell Wind Project Two LLC",
+        "plantid": "57965",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "57338",
+        "entityName": "Musselshell Wind Project Two LLC",
+        "plantName": "Musselshell Wind Project Two LLC",
+        "county": "Wheatland",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2012-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "57965",
+        "state": "MT",
+        "group_key": "PID:57965",
+        "nameplate_capacity_mw": 10.0,
+        "generation": 26514.0,
+        "generation_mw_avg": 3.026712328767123,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3026712328767123,
+        "capacity_factor_pct": 30.267123287671232
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.103333,
+          48.820278
+        ]
+      },
+      "properties": {
+        "plantName_gen": "NaturEner Rim Rock Energy",
+        "plantid": "57995",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "57370",
+        "entityName": "NaturEner Rim Rock Energy LLC",
+        "plantName": "NaturEner Rim Rock Energy",
+        "county": "Toole",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2012-12",
+        "balancing_authority_code": "WWA",
+        "balancing_authority_name": "NaturEner Wind Watch, LLC",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "57995",
+        "state": "MT",
+        "group_key": "PID:57995",
+        "nameplate_capacity_mw": 189.0,
+        "generation": 600534.0,
+        "generation_mw_avg": 68.55410958904109,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.36272015655577294,
+        "capacity_factor_pct": 36.27201565557729
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.639167,
+          47.333333
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Spion Kop Wind Farm",
+        "plantid": "58218",
+        "period": "2024-05",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "56815",
+        "entityName": "NorthWestern Energy (MT wind/thermal)",
+        "plantName": "Spion Kop Wind Farm",
+        "county": "Judith Basin",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2012-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "58218",
+        "state": "MT",
+        "group_key": "PID:58218",
+        "nameplate_capacity_mw": 40.0,
+        "generation": 110819.0,
+        "generation_mw_avg": 12.650570776255707,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3162642694063927,
+        "capacity_factor_pct": 31.62642694063927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.294722,
+          46.2275
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Flint Creek Hydroelectric LLC",
+        "plantid": "58392",
+        "period": "2024-01",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "9370",
+        "entityName": "Hydrodynamics Inc",
+        "plantName": "Flint Creek Hydroelectric LLC",
+        "county": "Granite",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2013-03",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "58392",
+        "state": "MT",
+        "group_key": "PID:58392",
+        "nameplate_capacity_mw": 2.0,
+        "generation": 11027.0,
+        "generation_mw_avg": 1.2587899543378995,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.6293949771689498,
+        "capacity_factor_pct": 62.93949771689498
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.2409,
+          48.3877
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Stoltze CoGen1",
+        "plantid": "58523",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "industrial-chp",
+        "sectorName": "Industrial CHP",
+        "entityid": "58498",
+        "entityName": "F H Stoltze Land & Lumber Co",
+        "plantName": "Stoltze CoGen1",
+        "county": "Flathead",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2013-10",
+        "balancing_authority_code": "BPAT",
+        "balancing_authority_name": "Bonneville Power Administration",
+        "energy_source_code": "WDS",
+        "energy_source_desc": "Wood Waste Solids",
+        "plantCode": "58523",
+        "state": "MT",
+        "group_key": "PID:58523",
+        "nameplate_capacity_mw": 2.8,
+        "generation": 17214.0,
+        "generation_mw_avg": 1.965068493150685,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.7018101761252447,
+        "capacity_factor_pct": 70.18101761252447
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.965278,
+          47.723333
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Fairfield Wind",
+        "plantid": "58966",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60025",
+        "entityName": "Greenbacker Renewable Energy Corporation",
+        "plantName": "Fairfield Wind",
+        "county": "Teton",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2014-05",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "58966",
+        "state": "MT",
+        "group_key": "PID:58966",
+        "nameplate_capacity_mw": 10.0,
+        "generation": 25925.0,
+        "generation_mw_avg": 2.959474885844749,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.2959474885844749,
+        "capacity_factor_pct": 29.59474885844749
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.087222,
+          46.449444
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Two Dot Wind Farm",
+        "plantid": "59003",
+        "period": "2024-05",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "56815",
+        "entityName": "NorthWestern Energy (MT wind/thermal)",
+        "plantName": "Two Dot Wind Farm",
+        "county": "Wheatland",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2014-06",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "59003",
+        "state": "MT",
+        "group_key": "PID:59003",
+        "nameplate_capacity_mw": 9.7,
+        "generation": 34841.0,
+        "generation_mw_avg": 3.9772831050228312,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.41002918608482797,
+        "capacity_factor_pct": 41.002918608482794
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.693138,
+          45.165525
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Pryor Mountain Wind",
+        "plantid": "59757",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "14354",
+        "entityName": "PacifiCorp",
+        "plantName": "Pryor Mountain Wind",
+        "county": "Carbon",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2021-04",
+        "balancing_authority_code": "PACE",
+        "balancing_authority_name": "PacifiCorp - East",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "59757",
+        "state": "MT",
+        "group_key": "PID:59757",
+        "nameplate_capacity_mw": 239.8,
+        "generation": 730700.0,
+        "generation_mw_avg": 83.41324200913242,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3478450459096431,
+        "capacity_factor_pct": 34.78450459096431
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.963,
+          47.723
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Greenfield Wind - MT",
+        "plantid": "60486",
+        "period": "2024-08",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60025",
+        "entityName": "Greenbacker Renewable Energy Corporation",
+        "plantName": "Greenfield Wind - MT",
+        "county": "Teton",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2016-10",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "60486",
+        "state": "MT",
+        "group_key": "PID:60486",
+        "nameplate_capacity_mw": 25.0,
+        "generation": 82086.0,
+        "generation_mw_avg": 9.37054794520548,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3748219178082192,
+        "capacity_factor_pct": 37.48219178082192
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.614,
+          45.8831
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Colstrip",
+        "plantid": "6076",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "15298",
+        "entityName": "Talen Montana LLC",
+        "plantName": "Colstrip",
+        "county": "Rosebud",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1984-01",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUB",
+        "energy_source_desc": "Subbituminous Coal",
+        "plantCode": "6076",
+        "state": "MT",
+        "group_key": "PID:6076",
+        "nameplate_capacity_mw": 1647.4,
+        "generation": 9028457.0,
+        "generation_mw_avg": 1030.6457762557077,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.6256196286607427,
+        "capacity_factor_pct": 62.561962866074275
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.15665,
+          47.6785
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Lewis & Clark",
+        "plantid": "6089",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "12199",
+        "entityName": "Montana-Dakota Utilities Co",
+        "plantName": "Lewis & Clark",
+        "county": "Richland",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2016-04",
+        "balancing_authority_code": "MISO",
+        "balancing_authority_name": "Midcontinent Independent Transmission System Operator, Inc..",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "6089",
+        "state": "MT",
+        "group_key": "PID:6089",
+        "nameplate_capacity_mw": 18.6,
+        "generation": 1812.0,
+        "generation_mw_avg": 0.20684931506849316,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.011120930917660922,
+        "capacity_factor_pct": 1.1120930917660923
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.649167,
+          45.855428
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Big Timber Wind Farm",
+        "plantid": "61155",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "56769",
+        "entityName": "Consolidated Edison Development Inc.",
+        "plantName": "Big Timber Wind Farm",
+        "county": "Sweet Grass",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2018-02",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "61155",
+        "state": "MT",
+        "group_key": "PID:61155",
+        "nameplate_capacity_mw": 25.0,
+        "generation": 72169.0,
+        "generation_mw_avg": 8.238470319634704,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.32953881278538816,
+        "capacity_factor_pct": 32.953881278538816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.565219,
+          45.703779
+        ]
+      },
+      "properties": {
+        "plantName_gen": "River Bend Solar, LLC",
+        "plantid": "61289",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60496",
+        "entityName": "Adapture Renewables, Inc.",
+        "plantName": "River Bend Solar, LLC",
+        "county": "Stillwater",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2017-04",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "61289",
+        "state": "MT",
+        "group_key": "PID:61289",
+        "nameplate_capacity_mw": 2.0,
+        "generation": 3594.0,
+        "generation_mw_avg": 0.41027397260273973,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.20513698630136987,
+        "capacity_factor_pct": 20.513698630136986
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.632624,
+          45.730113
+        ]
+      },
+      "properties": {
+        "plantName_gen": "South Mills Solar, LLC",
+        "plantid": "61290",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60496",
+        "entityName": "Adapture Renewables, Inc.",
+        "plantName": "South Mills Solar, LLC",
+        "county": "Big Horn",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2017-04",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "61290",
+        "state": "MT",
+        "group_key": "PID:61290",
+        "nameplate_capacity_mw": 3.0,
+        "generation": 5697.0,
+        "generation_mw_avg": 0.6503424657534247,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.21678082191780823,
+        "capacity_factor_pct": 21.678082191780824
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.063623,
+          46.694488
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Green Meadow Solar, LLC",
+        "plantid": "61291",
+        "period": "2024-08",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60496",
+        "entityName": "Adapture Renewables, Inc.",
+        "plantName": "Green Meadow Solar, LLC",
+        "county": "Lewis and Clark",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2017-04",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "61291",
+        "state": "MT",
+        "group_key": "PID:61291",
+        "nameplate_capacity_mw": 3.0,
+        "generation": 5626.0,
+        "generation_mw_avg": 0.6422374429223744,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.21407914764079147,
+        "capacity_factor_pct": 21.40791476407915
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.249048,
+          46.805739
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Great Divide Solar, LLC",
+        "plantid": "61335",
+        "period": "2024-08",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60496",
+        "entityName": "Adapture Renewables, Inc.",
+        "plantName": "Great Divide Solar, LLC",
+        "county": "Lewis and Clark",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2017-09",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "61335",
+        "state": "MT",
+        "group_key": "PID:61335",
+        "nameplate_capacity_mw": 3.0,
+        "generation": 6224.0,
+        "generation_mw_avg": 0.7105022831050228,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.23683409436834094,
+        "capacity_factor_pct": 23.683409436834093
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.253974,
+          47.547466
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Black Eagle Solar, LLC",
+        "plantid": "61336",
+        "period": "2024-12",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60496",
+        "entityName": "Adapture Renewables, Inc.",
+        "plantName": "Black Eagle Solar, LLC",
+        "county": "Cascade",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2017-09",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "61336",
+        "state": "MT",
+        "group_key": "PID:61336",
+        "nameplate_capacity_mw": 3.0,
+        "generation": 5165.0,
+        "generation_mw_avg": 0.5896118721461188,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.19653729071537293,
+        "capacity_factor_pct": 19.653729071537292
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.937935,
+          46.291439
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Magpie Solar, LLC",
+        "plantid": "61337",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60496",
+        "entityName": "Adapture Renewables, Inc.",
+        "plantName": "Magpie Solar, LLC",
+        "county": "Golden Valley",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2017-09",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "61337",
+        "state": "MT",
+        "group_key": "PID:61337",
+        "nameplate_capacity_mw": 3.0,
+        "generation": 5713.96,
+        "generation_mw_avg": 0.6522785388127854,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.2174261796042618,
+        "capacity_factor_pct": 21.74261796042618
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.3143,
+          48.4098
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Libby",
+        "plantid": "6172",
+        "period": "2024-07",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "19400",
+        "entityName": "USACE Northwestern Division",
+        "plantName": "Libby",
+        "county": "Lincoln",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1975-08",
+        "balancing_authority_code": "BPAT",
+        "balancing_authority_name": "Bonneville Power Administration",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "6172",
+        "state": "MT",
+        "group_key": "PID:6172",
+        "nameplate_capacity_mw": 525.0,
+        "generation": 1890551.0,
+        "generation_mw_avg": 215.81632420091324,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.41107871276364427,
+        "capacity_factor_pct": 41.10787127636443
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.476647,
+          45.86584
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Stillwater Wind, LLC",
+        "plantid": "61858",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "56545",
+        "entityName": "Pattern Operators LP",
+        "plantName": "Stillwater Wind, LLC",
+        "county": "Stillwater",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2018-10",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "61858",
+        "state": "MT",
+        "group_key": "PID:61858",
+        "nameplate_capacity_mw": 79.7,
+        "generation": 274800.0,
+        "generation_mw_avg": 31.36986301369863,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3935992849899452,
+        "capacity_factor_pct": 39.35992849899452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.499232,
+          45.765346
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Western Sugar Cooperative - Billings",
+        "plantid": "62319",
+        "period": "2024-10",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "industrial-chp",
+        "sectorName": "Industrial CHP",
+        "entityid": "61819",
+        "entityName": "Western Sugar Cooperative - Billings",
+        "plantName": "Western Sugar Cooperative - Billings",
+        "county": "Yellowstone",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2011-03",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUB",
+        "energy_source_desc": "Subbituminous Coal",
+        "plantCode": "62319",
+        "state": "MT",
+        "group_key": "PID:62319",
+        "nameplate_capacity_mw": 1.5,
+        "generation": 5292.0,
+        "generation_mw_avg": 0.6041095890410959,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.40273972602739727,
+        "capacity_factor_pct": 40.273972602739725
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.614592,
+          47.329911
+        ]
+      },
+      "properties": {
+        "plantName_gen": "South Peak Wind",
+        "plantid": "62939",
+        "period": "2024-09",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "59496",
+        "entityName": "ALLETE Clean Energy",
+        "plantName": "South Peak Wind",
+        "county": "Judith Basin",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2020-04",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "62939",
+        "state": "MT",
+        "group_key": "PID:62939",
+        "nameplate_capacity_mw": 80.0,
+        "generation": 258911.0,
+        "generation_mw_avg": 29.556050228310504,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.3694506278538813,
+        "capacity_factor_pct": 36.945062785388124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.727874,
+          46.649026
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Canyon Ferry",
+        "plantid": "6400",
+        "period": "2024-07",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "2518",
+        "entityName": "U S Bureau of Reclamation",
+        "plantName": "Canyon Ferry",
+        "county": "Lewis and Clark",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1953-12",
+        "balancing_authority_code": "WAUW",
+        "balancing_authority_name": "Western Area Power Administration UGP West",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "6400",
+        "state": "MT",
+        "group_key": "PID:6400",
+        "nameplate_capacity_mw": 52.400000000000006,
+        "generation": 275056.0,
+        "generation_mw_avg": 31.39908675799087,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.599219212938757,
+        "capacity_factor_pct": 59.9219212938757
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.602,
+          45.856
+        ]
+      },
+      "properties": {
+        "plantName_gen": "MTSUN",
+        "plantid": "64032",
+        "period": "2024-01",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "60025",
+        "entityName": "Greenbacker Renewable Energy Corporation",
+        "plantName": "MTSUN",
+        "county": "Yellowstone",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2023-01",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "64032",
+        "state": "MT",
+        "group_key": "PID:64032",
+        "nameplate_capacity_mw": 80.0,
+        "generation": 173865.0,
+        "generation_mw_avg": 19.847602739726028,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.24809503424657536,
+        "capacity_factor_pct": 24.809503424657535
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.746,
+          45.236
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Apex Solar",
+        "plantid": "64189",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "63803",
+        "entityName": "Apex Solar LLC",
+        "plantName": "Apex Solar",
+        "county": "Beaverhead",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2023-08",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "64189",
+        "state": "MT",
+        "group_key": "PID:64189",
+        "nameplate_capacity_mw": 80.0,
+        "generation": 156658.0,
+        "generation_mw_avg": 17.883333333333333,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.22354166666666667,
+        "capacity_factor_pct": 22.354166666666668
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.633807,
+          45.487869
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Madison Dam",
+        "plantid": "6422",
+        "period": "2024-11",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "13902",
+        "entityName": "NorthWestern Energy (MT Hydro)",
+        "plantName": "Madison Dam",
+        "county": "Madison",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2021-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "6422",
+        "state": "MT",
+        "group_key": "PID:6422",
+        "nameplate_capacity_mw": 16.4,
+        "generation": 76209.0,
+        "generation_mw_avg": 8.699657534246576,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.5304669228199133,
+        "capacity_factor_pct": 53.04669228199133
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.342137,
+          48.313067
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Flathead Landfill to Gas Energy Facility",
+        "plantid": "64505",
+        "period": "2024-03",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "6395",
+        "entityName": "Flathead Electric Coop Inc",
+        "plantName": "Flathead Landfill to Gas Energy Facility",
+        "county": "Flathead",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2009-06",
+        "balancing_authority_code": "BPAT",
+        "balancing_authority_name": "Bonneville Power Administration",
+        "energy_source_code": "LFG",
+        "energy_source_desc": "Landfill Gas",
+        "plantCode": "64505",
+        "state": "MT",
+        "group_key": "PID:64505",
+        "nameplate_capacity_mw": 3.2,
+        "generation": 17770.0,
+        "generation_mw_avg": 2.028538812785388,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.6339183789954337,
+        "capacity_factor_pct": 63.39183789954337
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.0708,
+          48.0592
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Big Fork",
+        "plantid": "6459",
+        "period": "2024-06",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "14354",
+        "entityName": "PacifiCorp",
+        "plantName": "Big Fork",
+        "county": "Flathead",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1927-07",
+        "balancing_authority_code": "PACE",
+        "balancing_authority_name": "PacifiCorp - East",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "6459",
+        "state": "MT",
+        "group_key": "PID:6459",
+        "nameplate_capacity_mw": 4.1,
+        "generation": 21336.0,
+        "generation_mw_avg": 2.4356164383561643,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.5940527898429669,
+        "capacity_factor_pct": 59.40527898429669
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.002086,
+          46.789608
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Clearwater Wind East",
+        "plantid": "66183",
+        "period": "2024-01",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "ipp-non-chp",
+        "sectorName": "IPP Non-CHP",
+        "entityid": "65311",
+        "entityName": "Clearwater Wind East, LLC",
+        "plantName": "Clearwater Wind East",
+        "county": "Custer",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2024-01",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "WND",
+        "energy_source_desc": "Wind",
+        "plantCode": "66183",
+        "state": "MT",
+        "group_key": "PID:66183",
+        "nameplate_capacity_mw": 207.9,
+        "generation": 766640.0,
+        "generation_mw_avg": 87.51598173515981,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.42095229309841176,
+        "capacity_factor_pct": 42.09522930984117
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4123,
+          48.0122
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Fort Peck",
+        "plantid": "6623",
+        "period": "2024-07",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "19635",
+        "entityName": "USACE-Omaha",
+        "plantName": "Fort Peck",
+        "county": "McCone",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "1943-07",
+        "balancing_authority_code": "WAUW",
+        "balancing_authority_name": "Western Area Power Administration UGP West",
+        "energy_source_code": "WAT",
+        "energy_source_desc": "Water",
+        "plantCode": "6623",
+        "state": "MT",
+        "group_key": "PID:6623",
+        "nameplate_capacity_mw": 162.4,
+        "generation": 751635.0,
+        "generation_mw_avg": 85.80308219178082,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.528344102166138,
+        "capacity_factor_pct": 52.834410216613804
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.760833,
+          45.65992
+        ]
+      },
+      "properties": {
+        "plantName_gen": "Yellowstone County Generating Station",
+        "plantid": "67766",
+        "period": "2024-10",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "electric-utility",
+        "sectorName": "Electric Utility",
+        "entityid": "56815",
+        "entityName": "NorthWestern Energy (MT wind/thermal)",
+        "plantName": "Yellowstone County Generating Station",
+        "county": "Yellowstone",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2024-07",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "NG",
+        "energy_source_desc": "Natural Gas",
+        "plantCode": "67766",
+        "state": "MT",
+        "group_key": "PID:67766",
+        "nameplate_capacity_mw": 207.0,
+        "generation": 83378.0,
+        "generation_mw_avg": 9.518036529680366,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.04598085280038824,
+        "capacity_factor_pct": 4.598085280038823
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.463734,
+          45.93728
+        ]
+      },
+      "properties": {
+        "plantName_gen": "GCC Trident Solar Project",
+        "plantid": "68260",
+        "period": "2024-02",
+        "stateid": "MT",
+        "stateName": "Montana",
+        "sector": "industrial-non-chp",
+        "sectorName": "Industrial Non-CHP",
+        "entityid": "66692",
+        "entityName": "GCC Trident LLC",
+        "plantName": "GCC Trident Solar Project",
+        "county": "Gallatin",
+        "status": "OP",
+        "statusDescription": "Operating",
+        "operating_year_month": "2022-12",
+        "balancing_authority_code": "NWMT",
+        "balancing_authority_name": "NorthWestern Energy (NWMT)",
+        "energy_source_code": "SUN",
+        "energy_source_desc": "Solar",
+        "plantCode": "68260",
+        "state": "MT",
+        "group_key": "PID:68260",
+        "nameplate_capacity_mw": 2.0,
+        "generation": 3687.0,
+        "generation_mw_avg": 0.4208904109589041,
+        "generation_unit": "MWh",
+        "generation_mw_unit": "MW",
+        "capacity_factor": 0.21044520547945206,
+        "capacity_factor_pct": 21.044520547945204
+      }
+    }
+  ]
+}

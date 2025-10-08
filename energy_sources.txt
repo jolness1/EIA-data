@@ -1,0 +1,12 @@
+Unique energy_source_code — energy_source_desc pairs
+------------------------------------------------
+LFG — Landfill Gas
+NG — Natural Gas
+PC — Petroleum Coke
+SUB — Subbituminous Coal
+SUN — Solar
+WAT — Water
+WC — Waste Coal
+WDS — Wood Waste Solids
+WH — Waste Heat
+WND — Wind
